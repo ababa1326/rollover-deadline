@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Rollover Deadline — 60-Day IRA/401k",
+  "version": "0.1.0",
+  "description": "Track the 60-day deadline to redeposit an IRA or 401k distribution before it becomes taxable. Enter the distribution date; the extension counts down. Private, local, no account.",
+  "permissions": ["storage", "alarms", "notifications"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Rollover Deadline"
+  },
+  "background": {
+    "service_worker": "sw.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
